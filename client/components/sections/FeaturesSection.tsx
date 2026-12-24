@@ -239,10 +239,12 @@ const features = [
 function FeatureRow({
     feature,
     Illustration,
+    index,
     reversed,
 }: {
     feature: (typeof features)[0];
     Illustration: React.ComponentType;
+    index: number;
     reversed: boolean;
 }) {
     return (

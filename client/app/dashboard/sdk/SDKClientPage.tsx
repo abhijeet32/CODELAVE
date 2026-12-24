@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { SDKInfo } from './page';
 
 function Toast({ message, visible }: { message: string, visible: boolean }) {

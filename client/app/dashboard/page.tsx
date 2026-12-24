@@ -22,7 +22,7 @@ export default function DashboardOverviewPage() {
         const sandboxes = await listSandboxes();
         setActiveSandboxes(sandboxes.filter(s => s.status === 'RUNNING'));
         setHasApiKey(true);
-      } catch {
+      } catch (e) {
         setHasApiKey(false);
       }
     } catch (err: any) {
